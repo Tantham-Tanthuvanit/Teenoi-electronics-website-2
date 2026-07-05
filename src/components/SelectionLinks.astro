@@ -1,0 +1,67 @@
+---
+import "../css/colors.css"
+import "../css/preset.css"
+
+const currentPath = Astro.url.pathname;
+
+const { page_link , page_name } = Astro.props;
+---
+
+<div class="buttonDiv">
+    <div class={currentPath === page_link ? "active-bar" : "bar"}/>
+    <a href={page_link} class={currentPath === page_link ? "active-text" : "text"}>{page_name}</a>
+</div>
+
+<style>
+    .buttonDiv {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .bar, .active-bar {
+        height: 5px;
+        margin-bottom: 0.5rem;
+        width: 110%;
+        background-color: var(--color-secondary);
+        transform-origin: center;
+        transition: transform 1s ease;
+    }
+
+    .bar {
+        transform: scaleY(1);
+        transition: transform 0.25s ease;
+    }
+    
+    .buttonDiv:hover .bar {
+        transform: scaleY(1.6);
+    }
+
+    .buttonDiv:hover .text {
+        text-decoration: none;
+        color: var(--color-inverse-text);
+        font-family: var(--font-title);
+        font-size: 2rem;
+        letter-spacing: 0.04em;
+    }
+
+    .active-bar {
+        transform: scaleY(1.6);
+    }
+
+    .text {
+        text-decoration: none;
+        color: var(--color-inverse-text);
+        font-family: var(--font-title);
+        font-size: 2rem;
+    }
+
+    .active-text {
+        text-decoration: none;
+        color: var(--color-inverse-text);
+        font-family: var(--font-title);
+        font-size: 2rem;
+        letter-spacing: 0.04em;
+    }
+
+</style>

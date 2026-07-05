@@ -1,0 +1,83 @@
+---
+import "../css/colors.css";
+
+import SelectionLink from "../components/SelectionLinks.astro";
+---
+
+<div class="container">
+<nav class="tab-bar">
+    <img class="teenoi-logo" src="/logos/TeenoiNavLogo.svg" />
+
+    <div class="selection-links">
+        <SelectionLink page_name="home" page_link="/" />
+        <SelectionLink page_name="robots" page_link="/robots" />
+        <SelectionLink page_name="sponsors" page_link="/sponsors" />
+        <SelectionLink page_name="members" page_link="/members" />
+        <SelectionLink page_name="contact" page_link="/contact" />
+    </div>
+
+    <img class="logo-spacer" src="/logos/TeenoiNavLogo.svg" />
+</nav>
+<div class="award-banners">
+    <img class="sustain-award" src="/award_banners/SustainAwardBanner.svg">
+    <img class="teamwork-award" src="/award_banners/TeamworkAwardBanner.svg">
+</div>
+</div>
+<style>
+    .award-banners {
+        position: fixed;
+        top: 0rem;
+        right: 4%;
+
+        display: flex;
+        gap: 0.5rem;
+        align-items: flex-start;
+    }
+
+    .sustain-award,
+    .teamwork-award {
+        transition: transform 0.2s ease;
+        transform-origin: top;
+    }
+
+    .sustain-award:hover,
+    .teamwork-award:hover {
+        transform: scale(1.1);
+    }
+
+    .tab-bar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 8rem;
+
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        align-items: center;
+
+        background-color: var(--color-primary);
+    }
+
+    .selection-links {
+        justify-self: center;
+        display: flex;
+        gap: 1.5rem;
+
+    }
+
+    .teenoi-logo,
+    .logo-spacer {
+        margin-top: -1rem;
+        height: 90%;
+        width: auto;
+    }
+
+    .teenoi-logo {
+        margin-left: 30%;
+    }
+
+    .logo-spacer {
+        visibility: hidden;
+    }
+</style>

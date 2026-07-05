@@ -1,0 +1,32 @@
+---
+import "@fontsource/poppins/400.css";
+import "@fontsource/poppins/600.css";
+import "@fontsource/poppins/700.css";
+
+import "@fontsource/bebas-neue/400.css";
+
+import "../css/colors.css";
+import "../css/preset.css";
+
+import Nav from "../components/nav.astro";
+
+import { ClientRouter } from "astro:transitions";
+---
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <ClientRouter />
+
+        <title>Teenoi electronics 32359</title>
+    </head>
+
+    <body>
+    <Nav />
+        <main>
+            <slot />
+        </main>
+    </body>
+</html>

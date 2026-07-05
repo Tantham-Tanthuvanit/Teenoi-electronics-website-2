@@ -1,0 +1,14 @@
+:root {
+    --color-primary: #8c1c1c;
+    --color-secondary: #bf4342;
+    --color-tertiary: #a78a7f;
+    --color-background: #e7d7c1;
+    --color-text: #735751;
+
+    --color-strong-highlight: #8c1c13;
+    --color-subtle-highlight: #bf4342;
+    --color-inverse-text: #e7d7c1;
+
+    --font-primary: "Poppins", sans-serif;
+    --font-title: "Bebas Neue", sans-serif;
+}
